@@ -82,6 +82,8 @@ experience:
   name: Merck & Co., Inc.
   dept: In Vitro Neuroimmunology Co-op, Discovery Neuroscience
   short_name: Merck
+  logo: /assets/images/badges/merck_logo.png
+  logo_alt: Merck
   date: Jun 2022 – Jan 2023
   description: >-
     <p>For my master's thesis, I built and validated an iPSC-derived microglia (iMGL) assay for NLRP3 inflammasome inhibition — a cellular model for neuroinflammation in the brain. I set up activation protocols (LPS priming followed by ATP or nigericin) in iMGLs, THP-1 cells and donor PBMCs, measured MCC950 potency in each, and showed that iMGLs give pharmacologically valid inhibition profiles comparable to established peripheral cell models. Along the way I identified a threefold serum-dependent potency shift caused by protein binding and used it to optimize the iMGL assay, and confirmed inflammasome assembly by imaging ASC specks.</p>
@@ -89,8 +91,8 @@ experience:
   name: Johns Hopkins Bayview Medical Center
   dept: ""
   short_name: Johns Hopkins
-  logo: /assets/images/badges/JHU_logo.png
-  logo_alt: Johns Hopkins
+  logo: /assets/images/badges/jhu_medicine_logo.png
+  logo_alt: Johns Hopkins Medicine
   date: Nov 2021 – May 2022
   description: >-
     <p>Alongside my master's at Johns Hopkins, I managed a clinical biorepository for neurological research, tracking CSF, plasma and serum samples in the Freezerpro LIMS to keep patient samples intact and well documented.</p>
