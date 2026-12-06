@@ -8,55 +8,6 @@ classes: wide
 
 {% assign profile = site.data.profile %}
 
-{% if profile.education %}
-<h2>Education</h2>
-
-<ul class="profile-list">
-  {% for item in profile.education %}
-  <li>
-    <div class="profile-list__heading">{{ item.name }}</div>
-    <div class="profile-list__sub">{{ item.dept }}</div>
-    <div class="profile-list__row">
-      <div>{{ item.position }}</div>
-      <div class="profile-list__date">{{ item.date }}</div>
-    </div>
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
-
-{% if profile.leadership_services %}
-<h2>Leadership and Services</h2>
-
-<ul class="profile-list">
-  {% for item in profile.leadership_services %}
-  <li>
-    <div class="profile-list__heading">{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
-    <div class="profile-list__row">
-      <div><em>{{ item.org }}</em>{% if item.note %}<span> · {{ item.note }}</span>{% endif %}</div>
-      <div class="profile-list__date">{{ item.date }}</div>
-    </div>
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
-
-{% if profile.courses_certification %}
-<h2>Courses and Certification</h2>
-
-<ul class="profile-list">
-  {% for item in profile.courses_certification %}
-  <li>
-    <div class="profile-list__heading">{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
-    <div class="profile-list__row">
-      <div><em>{{ item.org }}</em>{% if item.note %}<span> · {{ item.note }}</span>{% endif %}</div>
-      <div class="profile-list__date">{{ item.date }}</div>
-    </div>
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
-
 {% if profile.cv_link %}
 <div class="cv-viewer">
   <div class="cv-viewer__toolbar">
