@@ -1,9 +1,10 @@
 ---
-title:          "The G-protein coupled receptor GPR34 promotes the homeostatic state of microglia and restrains the disease-associated microglial response in an AD model"
-date:           2025-11-26 00:01:00 +0800
+title:          "The G-protein coupled receptor GPR34 promotes the homeostatic state of microglia and restrains the disease-associated microglial response in an Alzheimer’s disease model"
+date:           2026-01-01 12:00:00 +0000
 selected:       true
-pub:            "bioRxiv"
-pub_date:       "2025"
+pub:            "eLife"
+pub_post:       ", Reviewed Preprint"
+pub_date:       "2026"
 abstract: >-
   GPR34 maintains microglial homeostasis and limits disease-associated microglial activation in an Alzheimer's disease model. Loss of GPR34 shifts microglia toward inflammatory profiles, enhances glial pathology in 5xFAD mice without affecting amyloid plaque burden, and impairs myelin phagocytosis in human iPSC-derived microglia.
 authors:
@@ -42,5 +43,5 @@ authors:
   - Morgan Sheng
   - Prabhat S. Kunwar
 links:
-  Paper: https://www.biorxiv.org/content/10.1101/2025.11.26.690816v2
+  DOI: https://doi.org/10.7554/eLife.112104.1
 ---

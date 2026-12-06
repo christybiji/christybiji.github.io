@@ -1,0 +1,83 @@
+---
+layout: single
+title: CV
+navbar_title: CV
+author_profile: true
+classes: wide
+---
+
+{% assign profile = site.data.profile %}
+
+{% if profile.education %}
+<h2>Education</h2>
+
+<ul class="profile-list">
+  {% for item in profile.education %}
+  <li>
+    <div class="profile-list__heading">{{ item.name }}</div>
+    <div class="profile-list__sub">{{ item.dept }}</div>
+    <div class="profile-list__row">
+      <div>{{ item.position }}</div>
+      <div class="profile-list__date">{{ item.date }}</div>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% if profile.leadership_services %}
+<h2>Leadership and Services</h2>
+
+<ul class="profile-list">
+  {% for item in profile.leadership_services %}
+  <li>
+    <div class="profile-list__heading">{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
+    <div class="profile-list__row">
+      <div><em>{{ item.org }}</em>{% if item.note %}<span> · {{ item.note }}</span>{% endif %}</div>
+      <div class="profile-list__date">{{ item.date }}</div>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% if profile.courses_certification %}
+<h2>Courses and Certification</h2>
+
+<ul class="profile-list">
+  {% for item in profile.courses_certification %}
+  <li>
+    <div class="profile-list__heading">{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
+    <div class="profile-list__row">
+      <div><em>{{ item.org }}</em>{% if item.note %}<span> · {{ item.note }}</span>{% endif %}</div>
+      <div class="profile-list__date">{{ item.date }}</div>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% if profile.cv_link %}
+<div class="cv-viewer">
+  <div class="cv-viewer__toolbar">
+    <strong>Curriculum Vitae</strong>
+    <span class="cv-viewer__actions">
+      <a class="btn btn--inverse btn--small" href="{{ profile.cv_link | relative_url }}" target="_blank" rel="noopener">
+        <i class="fas fa-external-link-alt"></i> Open in new tab
+      </a>
+      <a class="btn btn--primary btn--small" href="{{ profile.cv_link | relative_url }}" download>
+        <i class="fas fa-download"></i> Download
+      </a>
+    </span>
+  </div>
+  <iframe
+    class="cv-viewer__frame"
+    src="{{ profile.cv_link | relative_url }}#toolbar=1&navpanes=1&scrollbar=1&view=FitH"
+    title="Curriculum Vitae PDF">
+  </iframe>
+</div>
+{% else %}
+<div class="notice--warning">
+  Add your CV by placing a PDF at <code>assets/files/cv.pdf</code> and setting <code>cv_link</code> in <code>_data/profile.yml</code>.
+</div>
+{% endif %}

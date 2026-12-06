@@ -42,4 +42,4 @@ images:
   title: Twilight sky
 ---
 
-{% include widgets/carousel.html id=page.id images=page.images height=page.height %}
+{% include showcase-carousel.html id=page.id images=page.images height=page.height %}

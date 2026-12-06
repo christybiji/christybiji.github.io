@@ -14,28 +14,78 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://christybiji.github.io"
+repository: "christybiji/christybiji.github.io"
+
+# Theme
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"
+locale: "en-US"
+title: "Christy Biji"
+name: "Christy Biji"
+atom_feed:
+  hide: true
+
+author:
+  name: "Christy Biji"
+  avatar: "/assets/images/photos/portrait.jpg"
+  bio: "Researcher<br>The Broad Institute of MIT & Harvard"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:biji@broadinstitute.org"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/christybiji"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/christybiji"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0009-0007-4457-4734"
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
 
 # Build settings
 markdown: kramdown
 plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
   - jekyll-email-protect
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
 # to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+include:
+  - _pages
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - gnn_dti/
+  - .venv_gnn/
+  - _old_template
 
 # timezone: Asia/Shanghai
 
 collections:
   - publications
-  - news
   - showcase
   - posts

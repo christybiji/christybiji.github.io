@@ -1,9 +1,9 @@
 ---
 title:          "Cancer target discovery enabled by transcriptome-based virtual CRISPR screening"
-date:           2025-10-24 00:01:00 +0800
+date:           2024-10-24 00:01:00 +0800
 selected:       true
 pub:            "bioRxiv"
-pub_date:       "2025"
+pub_date:       "2024"
 abstract: >-
   Machine learning infers cancer gene dependencies from tumor transcriptomes, enabling target discovery in rare cancers without experimental CRISPR screens. The approach recovers known vulnerabilities and validates a shared reliance on oxidative phosphorylation in TFE3 fusion-driven cancers.
 authors:

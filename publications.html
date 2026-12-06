@@ -1,0 +1,26 @@
+---
+layout: single
+title: Publications
+navbar_title: Publications
+author_profile: true
+toc: true
+toc_sticky: true
+---
+
+{% assign in_prep = site.publications | where: "in_preparation", true %}
+{% assign published = site.publications | where_exp: "item", "item.in_preparation != true" %}
+{% assign pubs_by_year = published | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+
+{% if in_prep.size > 0 %}
+<h2 id="in-preparation">In Preparation</h2>
+{% for item in in_prep %}
+  {% include publication-entry.html item=item %}
+{% endfor %}
+{% endif %}
+
+{% for year in pubs_by_year %}
+<h2 id="year-{{ year.name }}">{{ year.name }}</h2>
+{% for item in year.items %}
+  {% include publication-entry.html item=item %}
+{% endfor %}
+{% endfor %}

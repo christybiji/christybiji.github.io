@@ -13,12 +13,7 @@ orcid: 0009-0007-4457-4734
 
 short_bio_text_justify: false
 short_bio: >-
-  <p>
-    I currently work at the Broad Institute of MIT and Harvard, where I engineer and automate
-    high-throughput screening platforms to accelerate drug discovery. I'm passionate about
-    integrating complex experimental data with computational analysis to uncover therapeutic
-    strategies for challenging diseases, with the ultimate goal of delivering new treatments to patients.
-  </p>
+  <p>I'm a Research Associate II at the Broad Institute of MIT and Harvard at the Center for the Development of Therapeutics. I've built image-based and in-vitro screens across pediatric cancer, rare kidney cancer, rhabdomyosarcoma and psychiatric disease, working alongside chemists and computational biologists to turn experiments into decisions. I'm most interested in where large-scale experimental data meets machine learning, and in using that combination to find new treatments for hard-to-treat diseases.</p>
 
 portrait_url: /assets/images/photos/portrait.jpg
 cv_link: /assets/files/cv.pdf
@@ -41,29 +36,64 @@ education:
     Thesis: Extraction and Application of Hydrophobin
   date: Oct 2020
 
+# OLD experience list — kept for reference
+# experience:
+# - title: Research Associate II
+#   name: The Broad Institute of MIT & Harvard
+#   dept: Center for the Development of Therapeutics (CDoT)
+#   description: >-
+#     Executing a high-throughput Cell Painting screen using an automated pipeline with Opera Phenix, generating a large-scale morphological data set to identify novel, non-cytotoxic phenotypes in Pediatric Cancer (collaboration with Dr. Gregory Way, University of Colorado).
+#   date: Apr 2023 – Present
+# - title: Graduate Researcher
+#   name: Merck
+#   dept: Discovery Neuroscience
+#   description: >-
+#     Engineered and validated an iPSC-derived microglia platform to quantify dose-dependent NLRP3 inflammasome inhibition, establishing a novel cellular model for CNS-specific neuroinflammation.
+#   date: Jun 2022 – Jan 2023
+# - title: Graduate Biospecimen Manager
+#   name: Bayview Medical Centre at Johns Hopkins
+#   description: >-
+#     Managed a clinical biorepository for neurological research, leveraging a LIMS (Freezerpro) to ensure the integrity of key samples (CSF, plasma, serum) and enhance data quality.
+#   date: Nov 2021 – May 2022
+# - title: Undergraduate Researcher
+#   name: University of Pune
+#   description: >-
+#     Systematically improved the yield and purity of Hydrophobin protein by developing a data-driven framework to optimize the entire production pipeline, from upstream fermentation to downstream purification.
+#   date: May 2019 – May 2020
+
 experience:
 - title: Research Associate II
   name: The Broad Institute of MIT & Harvard
-  dept: Center for the Development of Therapeutics (CDoT)
-  description: >-
-    Executing a high-throughput Cell Painting screen using an automated pipeline with Opera Phenix, generating a large-scale morphological data set to identify novel, non-cytotoxic phenotypes in Pediatric Cancer (collaboration with Dr. Gregory Way, University of Colorado).
+  dept: Center for the Development of Therapeutics
+  short_name: Broad Institute
+  logo: /assets/images/badges/broad_wordmark.png
+  logo_alt: Broad Institute
   date: Apr 2023 – Present
-- title: Graduate Researcher
+  description: >-
+    <ul>
+    <li><strong>Pediatric Cancer Cell Morphology Atlas (PCCMA)</strong>, with the Way Lab, University of Colorado. I lead cell painting atlas of 56 pediatric cancer cell lines, built to find drugs that push cancer cells back toward a healthy state. The dataset is publicly available in the Cell Painting Gallery. I presented the work as first author at the 2025 Broad Retreat, and a first-author manuscript is in preparation.</li>
+    <li><strong>GPR34 agonist program</strong>, with the Stanley Center, Broad Institute. I led assay execution for the program's primary cell-based SAR assay. The series I screened produced Compound 4B, the validated GPR34 agonist used in <a href="https://doi.org/10.7554/eLife.112104.1" target="_blank" rel="noopener">our eLife reviewed preprint</a> (co-author).</li>
+    <li><strong>SAR support for neuropsychiatric drug discovery</strong>, with the Stanley Center, Broad Institute. I give the medicinal chemistry team feedback on chemist-designed analogs.</li>
+    <li><strong>Drug repurposing in TFE3 fusion-driven renal cell carcinoma</strong>, with Dr. Viswanathan, DFCI. I ran high-throughput dose-response screening for a drug repurposing screen in TFE3 fusion-driven renal cell carcinoma, contributing to <a href="https://doi.org/10.1101/2024.10.24.620074" target="_blank" rel="noopener">Cancer target discovery enabled by transcriptome-based virtual CRISPR screening</a> (co-author).</li>
+    <li><strong>Cell Painting in bipolar disorder</strong>, with Dr. Anne Carpenter, Purdue University. I developed the cell density and other conditions to profile patient-derived cell lines from people with bipolar disorder and from controls, and generated the imaging data for morphological comparison.</li>
+    <li><strong>Cell Painting in Lowe syndrome</strong>, with Dr. Anne Carpenter, Purdue University. I'm setting up Cell Painting in HK-2 human kidney proximal tubule cells to profile cellular phenotypes of Lowe syndrome.</li>
+    </ul>
+- title: Master's Thesis Researcher
   name: Merck
-  dept: Discovery Neuroscience
-  description: >-
-    Engineered and validated an iPSC-derived microglia platform to quantify dose-dependent NLRP3 inflammasome inhibition, establishing a novel cellular model for CNS-specific neuroinflammation.
+  dept: Discovery Neuroscience, Boston
+  short_name: Merck
   date: Jun 2022 – Jan 2023
+  description: >-
+    <p>For my master's thesis, I built and validated an iPSC-derived microglia (iMGL) assay for NLRP3 inflammasome inhibition — a cellular model for neuroinflammation in the brain. I set up activation protocols (LPS priming followed by ATP or nigericin) in iMGLs, THP-1 cells and donor PBMCs, measured MCC950 potency in each, and showed that iMGLs give pharmacologically valid inhibition profiles comparable to established peripheral cell models. Along the way I identified a threefold serum-dependent potency shift caused by protein binding and used it to optimize the iMGL assay, and confirmed inflammasome assembly by imaging ASC specks.</p>
 - title: Graduate Biospecimen Manager
-  name: Bayview Medical Centre at Johns Hopkins
-  description: >-
-    Managed a clinical biorepository for neurological research, leveraging a LIMS (Freezerpro) to ensure the integrity of key samples (CSF, plasma, serum) and enhance data quality.
+  name: Johns Hopkins Bayview Medical Center
+  dept: ""
+  short_name: Johns Hopkins
+  logo: /assets/images/badges/JHU_logo.png
+  logo_alt: Johns Hopkins
   date: Nov 2021 – May 2022
-- title: Undergraduate Researcher
-  name: University of Pune
   description: >-
-    Systematically improved the yield and purity of Hydrophobin protein by developing a data-driven framework to optimize the entire production pipeline, from upstream fermentation to downstream purification.
-  date: May 2019 – May 2020
+    <p>Alongside my master's at Johns Hopkins, I managed a clinical biorepository for neurological research, tracking CSF, plasma and serum samples in the Freezerpro LIMS to keep patient samples intact and well documented.</p>
 
 leadership_services:
 - title: Spot Award — awarded for excellence in the service of the department
@@ -97,65 +127,66 @@ courses_certification:
   link: https://www.coursera.org/account/accomplishments/verify/76QD38SE7QV7
 
 projects:
-- title: BoomExtractor — AI-Powered Scientific Workflow Visualization
-  subtitle: Broad Hackathon 2025
-  year: 2025
-  sort_date: 2025-10-01
-  date: "2025"
+- title: Graph Neural Networks for Drug–Target Affinity Prediction
+  subtitle: Independent project
+  sort_date: 2026-01-01
+  date: 2026 – present
   links:
-    GitHub: https://github.com/tsa87/BoomExtractor
-    Slides: https://docs.google.com/presentation/d/1UbBHLM_NPpPO3jWc8eBZ2J-47_iSfQUAAblDku2jzXc/edit?usp=sharing
-    BroadHacks: https://sites.google.com/broadinstitute.org/coderats/broadhacks/broadhacks-2025
+    Repo: https://github.com/christybiji/gnn-dti-repurposing
+    Slides: https://docs.google.com/presentation/d/1GMbtoF819UK9ZZD0D5BjrkQ7FkuDjUTu/edit?usp=sharing
   highlights:
   - >-
-    <strong>Awarded BroadHacks Best Overall Project and the People's Choice award.</strong>
-    (<a href="https://sites.google.com/broadinstitute.org/coderats/broadhacks/broadhacks-2025" target="_blank" rel="noopener">Link</a>)
+    Built a two-branch graph neural network (molecular graph + ESM-2 protein embeddings) on 46k BindingDB Kd
+    pairs, using a Tobit censored-regression loss to retain censored non-binders, and benchmarked it against simpler
+    baselines (including gradient boosting) across four split regimes and an inter-lab noise floor. Found and fixed a
+    gradient bug in the loss. The GNN still did not beat the best baseline on unseen drugs or targets (paired bootstrap);
+    reported as a negative result. Built a screening pipeline scoring 9.3M untested pairs, with novelty,
+    applicability-domain and PAINS filters (PyTorch, RDKit, ESM-2).
+- title: "BoomExtractor: AI-Powered Scientific Workflow Extraction"
+  subtitle: Broad Hackathon 2025
+  sort_date: 2025-12-01
+  date: Dec 2025
+  links:
+    Repo: https://github.com/tsa87/BoomExtractor
+    Slides: https://docs.google.com/presentation/d/1UbBHLM_NPpPO3jWc8eBZ2J-47_iSfQUAAblDku2jzXc/edit?usp=sharing
+  highlights:
   - >-
-    Led the end-to-end development of an AI-driven tool to accelerate research comprehension by automatically generating scientifically-validated experimental workflow diagrams from papers using <strong>Python, Gemini AI,</strong> and <strong>React</strong>.
-- title: MIT IDSS — Data Science and Machine Learning
-  subtitle: Course projects from the MIT IDSS program
-  year: 2025
-  sort_date: 2025-01-15
-  date: Jan 2025
-  subprojects:
-  - title: MIT-IDSS-Recommendation-System
-    subtitle: Recommendation Systems
-    links:
-      Project Link: https://github.com/christybiji/MIT-IDSS-Recommendation-System/blob/main/Recommendation_Systems_Learner_Notebook_Full_Code.ipynb
-    highlights:
-    - >-
-      Engineered an end-to-end recommendation system by benchmarking collaborative filtering models (User-User, SVD) and optimizing the top-performing <strong>SVD model</strong> with <code>GridSearchCV</code> to achieve a final <strong>RMSE of 0.88</strong>.
-  - title: MIT-IDSS-Lead-Scoring-Model
-    subtitle: Classification and Hypothesis Testing
-    links:
-      Project Link: https://github.com/christybiji/MIT-IDSS-Lead-Scoring-Model
-    highlights:
-    - >-
-      Developed an end-to-end lead scoring pipeline by tuning multiple classifiers (<strong>Random Forest, Decision Tree</strong>) with GridSearchCV to optimize for recall (&gt;82%), enabling data-driven prioritization of high-potential sales leads.
-  - title: "MIT IDSS Project: Customer Personality Segmentation"
-    subtitle: Making Sense of Unstructured Data
-    links:
-      Project Link: https://github.com/christybiji/MIT-IDSS-Customer-Segmentation/blob/main/Learner_Fullcode_Notebook.ipynb
-    highlights:
-    - >-
-      Applied unsupervised learning (<strong>K-Means</strong>, PCA) to segment a retail customer database, identifying and profiling distinct high-value and low-value personas to inform targeted marketing and retention strategies.
+    Co-developed an LLM-based tool that parses primary literature and generates validated experimental workflow
+    diagrams, reducing the time required to extract methods from papers (Python, Gemini API, React). Awarded
+    Best Overall Project and People’s Choice, BroadHacks 2025
+    (<a href="https://sites.google.com/broadinstitute.org/coderats/broadhacks/broadhacks-2025" target="_blank" rel="noopener">Link</a>).
+- title: Applied Machine Learning Projects
+  subtitle: MIT IDSS, Data Science & Machine Learning
+  sort_date: 2025-06-01
+  date: June 2025
+  links:
+    MIT-IDSS-Recommendation-System: https://github.com/christybiji/MIT-IDSS-Recommendation-System/blob/main/Recommendation_Systems_Learner_Notebook_Full_Code.ipynb
+    MIT-IDSS-Lead-Scoring-Model: https://github.com/christybiji/MIT-IDSS-Lead-Scoring-Model
+    "MIT IDSS Project: Customer Personality Segmentation": https://github.com/christybiji/MIT-IDSS-Customer-Segmentation/blob/main/Learner_Fullcode_Notebook.ipynb
+  highlights:
+  - >-
+    Built and benchmarked supervised and unsupervised pipelines across three datasets: matrix-factorization
+    recommendation (SVD, RMSE 0.88), tuned tree-based classification optimized for recall
+    (random forest, recall &gt;82%), and k-means/PCA segmentation, with hyperparameter tuning, cross-validation,
+    and metric selection appropriate to each problem.
 - title: Engineering Lungs with mtDNA-Edited iPSCs
-  subtitle: Tissue Engineering Project
-  year: 2021
+  subtitle: Johns Hopkins University
+  sort_date: 2022-12-01
+  date: Dec 2022
+  links:
+    Report: https://drive.google.com/file/d/184fPx2q_aPhLVmmhzl4-i1ZAozL0MHJV/view
+  highlights:
+  - >-
+    Literature review proposing a lung bioengineering framework that combines decellularized scaffolds with
+    autologous mtDNA-edited iPSCs to avoid transplant rejection, with a critical assessment of the technical caveats
+    limiting feasibility.
+- title: CRISPR-Cas9 Knockout of NEU3 to Improve Biologic Half-Life
+  subtitle: Johns Hopkins University
   sort_date: 2022-05-01
   date: May 2022
   links:
-    Technical Report: https://drive.google.com/file/d/184fPx2q_aPhLVmmhzl4-i1ZAozL0MHJV/view
+    Report: https://drive.google.com/file/d/1n1EknQuvMJ0atfk0cJCJgjuuSYsp3M5M/view
   highlights:
   - >-
-    Proposed a novel framework for lung bioengineering combining decellularized scaffolds with autologous, <strong>mtDNA-edited iPSCs</strong> to prevent transplant rejection and expand the donor organ pool.
-- title: Knockout NEU3 gene target with CRISPR-Cas9
-  subtitle: Cell & Tissue Engineering Lab
-  year: 2021
-  sort_date: 2020-05-01
-  date: May 2020
-  links:
-    Project Report: https://drive.google.com/file/d/1n1EknQuvMJ0atfk0cJCJgjuuSYsp3M5M/view
-  highlights:
-  - >-
-    Engineered a CRISPR-Cas9 gene-editing tool to knock out the sialidase Neu3 in CHO cells, a strategy aimed at increasing the sialylation and therapeutic half-life of recombinant hIFN&gamma;.
+    Designed a CRISPR-Cas9 strategy to knock out the sialidase NEU3 in CHO cells, increasing sialylation and
+    therapeutic half-life of recombinant hIFN-γ.

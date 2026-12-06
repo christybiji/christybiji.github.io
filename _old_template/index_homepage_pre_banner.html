@@ -1,0 +1,27 @@
+---
+layout: single
+title: Homepage
+navbar_title: Home
+author_profile: true
+classes: wide home-page
+---
+
+{% assign profile = site.data.profile %}
+
+<h2>About Me</h2>
+
+{{ profile.short_bio }}
+
+<h2>Research Experience</h2>
+
+{% for item in profile.experience %}
+<div class="research-entry">
+  <p class="research-entry__heading">
+    <strong>{{ item.title }}</strong> · {{ item.name }}{% if item.dept and item.dept != "" %} · {{ item.dept }}{% endif %}
+    <em class="research-entry__date">{{ item.date }}</em>
+  </p>
+  <div class="research-entry__description">
+    {{ item.description }}
+  </div>
+</div>
+{% endfor %}

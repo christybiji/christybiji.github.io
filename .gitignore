@@ -8,3 +8,10 @@ vendor/
 Gemfile.lock
 
 .DS_Store
+
+# Python environments and caches for gnn_dti/
+.venv*/
+__pycache__/
+*.pyc
+gnn_dti/cache/
+gnn_dti/tests/.cache/

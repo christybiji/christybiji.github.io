@@ -1,0 +1,40 @@
+{% assign carousel_id = include.id | slugify %}
+<div class="showcase-carousel" id="{{ carousel_id }}">
+  <div class="showcase-carousel__track" style="height: {{ include.height }};">
+    {% for item in include.images %}
+    <figure class="showcase-carousel__slide">
+      {% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener">{% endif %}
+      <img src="{{ item.src | relative_url }}" alt="{{ item.title }}" loading="lazy">
+      {% if item.link %}</a>{% endif %}
+      <figcaption class="showcase-carousel__caption">
+        <strong>{{ item.title }}</strong>
+        {% if item.desc %}<br>{{ item.desc }}{% endif %}
+      </figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+  <button type="button" class="showcase-carousel__nav showcase-carousel__nav--prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+  <button type="button" class="showcase-carousel__nav showcase-carousel__nav--next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+</div>
+<script>
+  (function () {
+    var root = document.getElementById("{{ carousel_id }}");
+    var track = root.querySelector(".showcase-carousel__track");
+    function step(direction) {
+      var atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+      var atStart = track.scrollLeft <= 0;
+      if (direction > 0 && atEnd) {
+        track.scrollTo({ left: 0, behavior: "smooth" });
+      } else if (direction < 0 && atStart) {
+        track.scrollTo({ left: track.scrollWidth, behavior: "smooth" });
+      } else {
+        track.scrollBy({ left: direction * track.clientWidth, behavior: "smooth" });
+      }
+    }
+    root.querySelector(".showcase-carousel__nav--prev").addEventListener("click", function () { step(-1); });
+    root.querySelector(".showcase-carousel__nav--next").addEventListener("click", function () { step(1); });
+    var timer = setInterval(function () { step(1); }, 5000);
+    root.addEventListener("mouseenter", function () { clearInterval(timer); });
+    root.addEventListener("mouseleave", function () { timer = setInterval(function () { step(1); }, 5000); });
+  })();
+</script>

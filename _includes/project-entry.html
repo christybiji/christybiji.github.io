@@ -1,0 +1,33 @@
+{% assign item = include.item %}
+<div class="project-entry">
+  <p class="project-entry__title">{{ item.title }}</p>
+  {% if item.links %}
+  <p class="project-entry__links">
+    {% for link in item.links %}<a href="{{ link[1] }}" target="_blank" rel="noopener">[{{ link[0] }}]</a>{% unless forloop.last %} {% endunless %}{% endfor %}
+  </p>
+  {% endif %}
+  {% if item.subtitle %}<p class="project-entry__subtitle"><em>{{ item.subtitle }}</em></p>{% endif %}
+
+  {% if item.subprojects %}
+  {% for subproject in item.subprojects %}
+  <div class="project-entry__sub">
+    <p class="project-entry__subtitle-heading">{{ subproject.title }}</p>
+    {% if subproject.links %}
+    <p class="project-entry__links">
+      {% for link in subproject.links %}<a href="{{ link[1] }}" target="_blank" rel="noopener">[{{ link[0] }}]</a>{% unless forloop.last %} {% endunless %}{% endfor %}
+    </p>
+    {% endif %}
+    {% if subproject.subtitle %}<p class="project-entry__subtitle"><em>{{ subproject.subtitle }}</em></p>{% endif %}
+    {% for highlight in subproject.highlights %}
+    <p class="project-entry__highlight">{{ highlight }}</p>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  {% elsif item.highlights %}
+  {% for highlight in item.highlights %}
+  <p class="project-entry__highlight">{{ highlight }}</p>
+  {% endfor %}
+  {% endif %}
+
+  {% if item.date %}<p class="project-entry__date">{{ item.date }}</p>{% endif %}
+</div>

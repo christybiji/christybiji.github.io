@@ -1,0 +1,18 @@
+{% assign item = include.item %}
+<div class="pub-entry">
+  <p class="pub-entry__title">{{ item.title }}</p>
+  <p class="pub-entry__authors">{% include author-list.html authors=item.authors %}</p>
+  <p class="pub-entry__venue">{{ item.pub_pre }}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }}</p>
+  {% if item.abstract %}<p class="pub-entry__abstract">{{ item.abstract }}</p>{% endif %}
+  {% if item.links %}
+  <p class="pub-entry__links">
+    {% for link in item.links %}
+    {% if link[1].url %}
+    <a target="{{ link[1]['target'] }}" href="{{ link[1]['url'] }}">[{{ link[0] }}]</a>
+    {% else %}
+    <a target="_blank" rel="noopener" href="{{ link[1] }}">[{{ link[0] }}]</a>
+    {% endif %}
+    {% endfor %}
+  </p>
+  {% endif %}
+</div>

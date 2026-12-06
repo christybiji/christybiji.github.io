@@ -1,0 +1,46 @@
+---
+layout: single
+title: Projects
+navbar_title: Projects
+author_profile: true
+toc: true
+toc_sticky: true
+---
+
+{% assign project_posts = site.posts | where_exp: "item", "item.tags contains 'Projects'" | sort: "date" | reverse %}
+{% assign profile_projects = site.data.profile.projects | sort: "sort_date" | reverse %}
+
+{% assign years = "" | split: "" %}
+{% for item in profile_projects %}
+  {% assign item_year = item.sort_date | date: "%Y" | split: "," %}
+  {% assign years = years | concat: item_year %}
+{% endfor %}
+{% for item in project_posts %}
+  {% assign post_year = item.date | date: "%Y" | split: "," %}
+  {% assign years = years | concat: post_year %}
+{% endfor %}
+{% assign years = years | uniq | sort | reverse %}
+
+{% for year in years %}
+<h2 id="year-{{ year }}">{{ year }}</h2>
+{% for item in profile_projects %}
+  {% assign item_year = item.sort_date | date: "%Y" %}
+  {% if item_year == year %}
+    {% include project-entry.html item=item %}
+  {% endif %}
+{% endfor %}
+{% for item in project_posts %}
+  {% assign post_year = item.date | date: "%Y" %}
+  {% if post_year == year %}
+  <div class="project-entry">
+    <p class="project-entry__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></p>
+    <p class="project-entry__meta">
+      <i class="fas fa-calendar-alt"></i> {{ item.date | date: "%B %d, %Y" }}
+      {% if item.tags %}&nbsp; <i class="fas fa-tags"></i> {{ item.tags | join: ", " }}{% endif %}
+    </p>
+    <p class="project-entry__highlight">{% if item.excerpt %}{{ item.excerpt | strip_html | truncate: 500 }}{% else %}{{ item.content | strip_html | truncate: 500 }}{% endif %}</p>
+    <p><a href="{{ item.url | relative_url }}">Read more <i class="fas fa-angle-double-right"></i></a></p>
+  </div>
+  {% endif %}
+{% endfor %}
+{% endfor %}
