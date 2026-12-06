@@ -5,7 +5,34 @@
 @charset "utf-8";
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+$max-width: 1320px;
 @import "minimal-mistakes";
+
+/* calmer font sizes: Minimal Mistakes scales the base font up to 20–22px on desktop by default */
+html { font-size: 16px; }
+@media (min-width: 48em) { html { font-size: 16.5px; } }
+@media (min-width: 64em) { html { font-size: 17px; } }
+@media (min-width: 80em) { html { font-size: 17.5px; } }
+
+/* keep line length readable in the main column */
+.home-page .page__content { max-width: 52em; }
+
+/* sidebar a bit wider on desktop so the photo can be bigger */
+@media (min-width: 64em) {
+  .home-page .sidebar { width: 230px; }
+  .home-page .author__avatar { display: block; }
+  .home-page .author__avatar img {
+    width: 210px; height: 210px; max-width: 210px;
+    object-fit: cover; border-radius: 50%;
+    margin-top: -105px; border: 5px solid #fff;
+    position: relative; z-index: 2;
+  }
+}
+
+/* phones/tablets: no overlap, moderate photo size */
+@media (max-width: 63.9375em) {
+  .home-page .author__avatar img { width: 120px; height: 120px; max-width: 120px; margin-top: 0; }
+}
 
 .not-found #page-title {
   display: none;
@@ -29,9 +56,6 @@
   .home-page .sidebar {
     overflow: visible;
     opacity: 1;
-  }
-  .home-page .author__avatar img {
-    margin-top: -120px;
   }
 }
 
